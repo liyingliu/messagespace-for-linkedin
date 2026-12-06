@@ -2,6 +2,8 @@
 
 MessageSpace gives LinkedIn's full Messaging page more room. It can remove layout width limits, hide the right sidebar, and compact the composer. You can adjust the conversation list width and message box height from the extension popup.
 
+![Before and after: MessageSpace gives the active LinkedIn conversation more room](docs/before-after.svg)
+
 ## Install from source
 
 1. Download or clone this repository.
