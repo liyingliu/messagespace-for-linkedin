@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; width: 300px; margin: 0; padding: 14px; color: #1f1f1f; }
+    h1 { font-size: 15px; margin: 0 0 10px; }
+    label { display: flex; align-items: flex-start; gap: 8px; padding: 7px 0; cursor: pointer; line-height: 1.35; }
+    input { margin: 2px 0 0; }
+    .slider-setting { padding: 8px 0; }
+    .slider-heading { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+    .slider-heading output { color: #555; font-variant-numeric: tabular-nums; }
+    input[type="range"] { width: 100%; margin: 0; }
+    p { color: #666; font-size: 12px; line-height: 1.4; margin: 10px 0 0; }
+  </style>
+</head>
+<body>
+  <h1>MessageSpace</h1>
+  <label><input type="checkbox" id="wide"> Remove page width limit</label>
+  <label><input type="checkbox" id="noaside"> Hide right sidebar</label>
+  <label><input type="checkbox" id="compact"> Compact compose box</label>
+  <div class="slider-setting">
+    <div class="slider-heading"><label for="composerHeight">Message box height</label><output id="composerHeightValue"></output></div>
+    <input type="range" id="composerHeight" min="24" max="64" step="4">
+  </div>
+  <div class="slider-setting">
+    <div class="slider-heading"><label for="conversationListWidth">Conversation list width</label><output id="conversationListWidthValue"></output></div>
+    <input type="range" id="conversationListWidth" min="16" max="36" step="2">
+  </div>
+  <p>Changes apply immediately on linkedin.com/messaging.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="MessageSpace icon">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#252044"/>
+      <stop offset="1" stop-color="#173E62"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="96" height="96" rx="26" fill="url(#bg)"/>
+  <path d="M37 39h54a9 9 0 0 1 9 9v27a9 9 0 0 1-9 9H61L45 96v-12h-8a9 9 0 0 1-9-9V48a9 9 0 0 1 9-9Z" fill="#F6FAFF"/>
+  <circle cx="48" cy="62" r="4" fill="#34375A"/>
+  <circle cx="64" cy="62" r="4" fill="#34375A"/>
+  <circle cx="80" cy="62" r="4" fill="#34375A"/>
+  <path d="M34 43 25 34m0 0h9m-9 0v9M94 43l9-9m0 0h-9m9 0v9M34 83l-9 9m0 0h9m-9 0v-9m69 0 9 9m0 0h-9m9 0v-9" stroke="#78E2D5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

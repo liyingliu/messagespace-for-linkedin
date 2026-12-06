@@ -1,0 +1,99 @@
+/* Scope all visual changes to LinkedIn's full Messaging page. */
+html.wm-wide .scaffold-layout,
+html.wm-wide .scaffold-layout__inner,
+html.wm-wide .scaffold-layout__row,
+html.wm-wide .scaffold-layout__main,
+html.wm-wide [data-wm-layout-root] {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+}
+
+/* Keep the conversation list readable while giving the active thread the rest. */
+html.wm-wide [data-wm-conversation-grid] {
+  width: 100% !important;
+  max-width: none !important;
+  grid-template-columns: minmax(180px, var(--wm-list-width, 22%)) minmax(0, 1fr) !important;
+}
+
+/* The message card sits in LinkedIn's named-line scaffold grid. Hide its
+   neighboring sidebar by letting this page's section span the full grid. */
+html.wm-wide [data-wm-scaffold-grid],
+html.wm-wide [data-wm-scaffold-shell] {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+}
+
+html.wm-wide [data-wm-main-panel] {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+}
+
+html.wm-wide .scaffold-layout__inner,
+html.wm-wide .scaffold-layout__row {
+  width: 100% !important;
+}
+
+/* LinkedIn currently renders the central messaging area as semantic main. */
+html.wm-wide main {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+
+html.wm-noaside .scaffold-layout__aside,
+html.wm-noaside aside,
+html.wm-noaside [role="complementary"],
+html.wm-noaside [data-wm-hide] {
+  display: none !important;
+}
+
+/* The live composer is a contenteditable ProseMirror textbox with generated classes. */
+html.wm-compact [contenteditable="true"][role="textbox"],
+html.wm-compact [class*="msg-form__contenteditable"] {
+  height: var(--wm-composer-height, 48px) !important;
+  min-height: var(--wm-composer-height, 48px) !important;
+  max-height: var(--wm-composer-height, 48px) !important;
+  overflow-y: auto !important;
+}
+
+html.wm-compact [data-wm-editor-shell],
+html.wm-compact [data-wm-editor-surface],
+html.wm-compact [data-wm-editor-row],
+html.wm-compact [data-wm-editor-wrapper],
+html.wm-compact [data-wm-composer-grid] {
+  min-height: 0 !important;
+  height: auto !important;
+  grid-template-rows: auto !important;
+}
+
+html.wm-compact [data-wm-editor-surface] {
+  padding: 4px 8px !important;
+}
+
+html.wm-compact [data-wm-composer-shell] {
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 4px 0 !important;
+  row-gap: 0 !important;
+}
+
+html.wm-compact [data-wm-send-toolbar] {
+  min-height: 28px !important;
+  height: auto !important;
+  padding: 0 6px !important;
+  align-items: center !important;
+}
+
+html.wm-compact [data-wm-send-toolbar] button {
+  min-height: 28px !important;
+  height: 28px !important;
+}
+
+html.wm-compact [class*="msg-form__msg-content-container"] {
+  min-height: 0 !important;
+}
